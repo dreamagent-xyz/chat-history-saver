@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Vikrant-Project — Chat History Saver</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Ambient glow layers -->
+    <div class="bg-glow bg-glow-teal" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-purple" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="hdr">
+      <div class="brand">
+        <img src="logo.png" alt="" class="brand-logo" />
+        <div class="brand-text">
+          <h1 class="brand-name">Vikrant<span class="brand-accent">-Project</span></h1>
+          <p class="brand-sub">Chat History Saver</p>
+        </div>
+      </div>
+      <div class="status-pill" id="status-pill" title="Live capture status">
+        <span class="pulse-dot" id="pulse-dot"></span>
+        <span class="status-text" id="status-text">LIVE</span>
+      </div>
+    </header>
+
+    <!-- Site + stats row -->
+    <section class="meta">
+      <div class="meta-card">
+        <span class="meta-label">SITE</span>
+        <span class="meta-value" id="site-badge">—</span>
+      </div>
+      <div class="meta-card">
+        <span class="meta-label">MESSAGES</span>
+        <span class="meta-value count" id="msg-count">0</span>
+      </div>
+      <div class="meta-card session">
+        <span class="meta-label">SESSION</span>
+        <span class="meta-value mono small" id="session-id-display">no session</span>
+      </div>
+    </section>
+
+    <!-- Message list -->
+    <section class="list-wrap">
+      <div class="list" id="message-list">
+        <div class="empty-state" id="empty-state">
+          <div class="empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+          </div>
+          <p class="empty-title">No messages captured yet</p>
+          <p class="empty-sub">Open Claude, ChatGPT, Gemini or Emergent and start chatting — capture is automatic.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Action bar -->
+    <section class="actions">
+      <button class="btn btn-primary" id="btn-copy" data-testid="btn-copy">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+        </svg>
+        <span>Copy Resume Prompt</span>
+      </button>
+      <button class="btn btn-ghost" id="btn-download" data-testid="btn-download" title="Download as .txt">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+      </button>
+      <button class="btn btn-danger" id="btn-clear" data-testid="btn-clear" title="Clear current session">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="3 6 5 6 21 6"/>
+          <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+        </svg>
+      </button>
+    </section>
+
+    <!-- Status bar -->
+    <footer class="status-bar" id="status-bar">Ready</footer>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" hidden></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

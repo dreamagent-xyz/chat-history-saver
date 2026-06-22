@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build artifacts
+*.log
+build.log
+*.bak
+node_modules/
+
+# Local dev keys (NEVER commit)
+*.pem
+.env
+.env.*
+!.env.example
