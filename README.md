@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/logo.png" alt="Vikrant-Project — Chat History Saver" width="520" />
+<img src="docs/logo.png" alt="dreamagent-xyz — Chat History Saver" width="520" />
 
 # Chat History Saver
 
@@ -8,7 +8,7 @@
 
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-2dd4bf?style=for-the-badge&logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/extensions/mv3/intro/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-1.2.1-3b82f6?style=for-the-badge)](https://github.com/vikrant-project/chat-history-saver/releases)
+[![Version](https://img.shields.io/badge/Version-1.2.1-3b82f6?style=for-the-badge)](https://github.com/dreamagent-xyz/chat-history-saver/releases)
 [![Platform](https://img.shields.io/badge/Chrome%20%7C%20Edge%20%7C%20Brave-Compatible-4ade80?style=for-the-badge)](#-installation)
 
 **A blazingly fast, zero-config browser extension that silently captures your AI chat history (Claude · ChatGPT · Gemini · Emergent + universal fallback) so you can resume exactly where you left off — even after your credits run out or your session expires.**
@@ -54,17 +54,17 @@ All that context. All those clarifications. All those refined prompts. **Gone.**
 
 ### Option A — Load Unpacked (Recommended for now)
 
-1. Download the latest **`chat-history-saver-v1.2.1.zip`** from the [Releases page](https://github.com/vikrant-project/chat-history-saver/releases)
+1. Download the latest **`chat-history-saver-v1.2.1.zip`** from the [Releases page](https://github.com/dreamagent-xyz/chat-history-saver/releases)
 2. Unzip it anywhere on your computer
 3. Open `chrome://extensions/` (or `edge://extensions/`, `brave://extensions/`)
 4. Toggle **Developer mode** ON (top-right)
 5. Click **Load unpacked** → select the unzipped folder
-6. Done! The Vikrant-Project icon appears in your toolbar 🎉
+6. Done! The dreamagent-xyz icon appears in your toolbar 🎉
 
 ### Option B — From source
 
 ```bash
-git clone https://github.com/vikrant-project/chat-history-saver.git
+git clone https://github.com/dreamagent-xyz/chat-history-saver.git
 cd chat-history-saver
 # Then load the folder unpacked as in Option A
 ```
@@ -79,7 +79,7 @@ cd chat-history-saver
 Just chat normally. The extension runs silently. No popup, no notification, no friction.
 
 ### Resume after running out of credits
-1. Click the **Vikrant-Project** icon in your toolbar
+1. Click the **dreamagent-xyz** icon in your toolbar
 2. You'll see all captured messages with a live count
 3. Click **`📋 Copy Resume Prompt`**
 4. Open a new AI chat (same platform or a different one — ChatGPT, Claude, Gemini, anything)
@@ -252,7 +252,7 @@ PRs are welcome! Especially for:
 - New export formats
 
 ```bash
-git clone https://github.com/vikrant-project/chat-history-saver.git
+git clone https://github.com/dreamagent-xyz/chat-history-saver.git
 # Edit, test by loading unpacked in chrome://extensions
 # Open a PR
 ```
@@ -280,14 +280,14 @@ A: Because losing a 2-hour deep dive with an AI because of a usage cap is one of
 
 ## 📜 License
 
-MIT © [Vikrant-Project](https://github.com/vikrant-project)
+MIT © [dreamagent-xyz](https://github.com/dreamagent-xyz)
 
 ---
 
 <div align="center">
 
-**Built with ☕ and frustration by [Vikrant-Project](https://github.com/vikrant-project)**
+**Built with ☕ and frustration by [dreamagent-xyz](https://github.com/dreamagent-xyz)**
 
-If this saved you a session, [⭐ star the repo](https://github.com/vikrant-project/chat-history-saver).
+If this saved you a session, [⭐ star the repo](https://github.com/dreamagent-xyz/chat-history-saver).
 
 </div>

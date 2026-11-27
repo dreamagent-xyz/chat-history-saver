@@ -1,4 +1,4 @@
-// Vikrant-Project — Chat History Saver popup v1.2.0
+// dreamagent-xyz — Chat History Saver popup v1.2.0
 
 const SESSION_KEY = "ai_chat_history_session_id";
 

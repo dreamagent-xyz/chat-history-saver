@@ -16,7 +16,7 @@ All notable changes to **Chat History Saver** are documented here.
 ## [1.2.0] — 2026-01-23
 
 ### Added
-- **Premium UI refresh** branded as *Vikrant-Project — Chat History Saver*
+- **Premium UI refresh** branded as *dreamagent-xyz — Chat History Saver*
 - Logo in popup header, glass-morphism dark panel
 - Live-capture pulse-dot indicator (green = capturing, idle = nothing yet)
 - Color-coded message bubbles: teal accent for user, purple for assistant
